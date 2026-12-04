@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Reis naar Bosnië</title>
+    <link rel="stylesheet" href="../css/contact.css">
+    <link rel="stylesheet" href="../css/wireframe.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">
+            <img src="../logo.jpg" alt="Vlag Bosnië" class="profile-pic">
+            <span>Amsal - Bosnië Reis</span>
+        </div>
+        <button class="hamburger" id="hamburger-btn">☰</button>
+        <nav class="nav-links" id="nav-links">
+            <a href="index.html">Home</a>
+            <a href="inpaklijst.html">Inpaklijst</a>
+            <a href="route.html">Route</a>
+            <a href="schema.html">Reisschema</a>
+            <a href="vaardigheden.html">Vaardigheden</a>
+            <a href="contact.html" class="active">Contact</a>
+            <button id="theme-toggle" class="theme-btn">Dark Mode</button>
+        </nav>
+    </header>
+    <main class="main-content">
+        <div class="status-balk">
+            <span id="welkomstbericht">Welkom op mijn portfolio!</span>
+            <span id="countdown">Inleverdatum wordt geladen...</span>
+        </div>
+        <h1>Contact opnemen over Bosnië</h1>
+        <form class="contact-box" id="contact-form">
+            <div class="veld"><label>Naam:</label><input type="text" required></div>
+            <div class="veld"><label>Email:</label><input type="email" required></div>
+            <div class="veld"><label>Onderwerp:</label><input type="text"></div>
+            <div class="veld"><label>Bericht:</label><textarea rows="4" required></textarea></div>
+            <button type="submit">Versturen</button>
+        </form>
+    </main>
+    <footer class="footer">
+        <div class="footer-links">
+            <a href="contact.html">Contact</a>
+            <a href="vaardigheden.html">Vaardigheden</a>
+        </div>
+        <p class="footer-copy">Reisverslag Bosnië - Gemaakt door Amsal | Copyright © 2026 Amsal</p>
+    </footer>
+    <script src="../js/contact.js"></script>
+</body>
+</html>

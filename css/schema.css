@@ -1,0 +1,35 @@
+.hero-section {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.hero-text {
+    width: 100%;
+}
+
+.reis-tabel {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+    font-size: 16px;
+}
+
+.reis-tabel th,
+.reis-tabel td {
+    padding: 14px 16px;
+    border: 1px solid #64b5f6;
+    text-align: left;
+}
+
+.reis-tabel thead tr {
+    background-color: #0d47a1;
+    color: white;
+}
+
+.reis-tabel tbody tr:nth-child(even) {
+    background-color: #e3f2fd;
+}
+
+.reis-tabel tbody tr:hover {
+    background-color: #bbdefb;
+}

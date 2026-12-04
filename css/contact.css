@@ -1,0 +1,42 @@
+.contact-box {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    border: 2px solid #64b5f6;
+    max-width: 500px;
+    margin-top: 20px;
+}
+
+.veld {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #0d47a1;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #90caf9;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+button {
+    background-color: #0d47a1;
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #fbc02d;
+    color: #000000;
+}
