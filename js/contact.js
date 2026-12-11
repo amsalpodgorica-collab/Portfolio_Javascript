@@ -1,5 +1,5 @@
 if (document.cookie.indexOf("cookies=ja") === -1) {
-    alert("Deze website gebruikt cookies. Klik op OK om cookies te accepteren.");
+    alert("Deze website gebruikt cookies. Klik op OK om te accepteren.");
     document.cookie = "cookies=ja; max-age=86400; path=/";
     console.log("Gebruiker heeft de cookie popup geaccepteerd.");
 }
